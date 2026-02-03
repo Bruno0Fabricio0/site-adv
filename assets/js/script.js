@@ -158,7 +158,7 @@ function onFormSubmit(e) {
     return;
   }
   const delta = Date.now() - formStartTs;
-  if (delta < 2500 || mensagem.length < 10) {
+  if (delta < 1000 || mensagem.length < 3) {
     status.textContent = 'Verificação de segurança: tente novamente.';
     return;
   }
