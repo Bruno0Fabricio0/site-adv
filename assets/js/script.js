@@ -162,7 +162,7 @@ function onFormSubmit(e) {
     status.textContent = 'Verificação de segurança: tente novamente.';
     return;
   }
-  const to = 'caralinabaia1@gmail.com';
+  const to = 'advocacia.carolinabaia@gmail.com';
   const subj = encodeURIComponent(`[Site] ${assunto} — ${nome}`);
   const bodyLines = [
     `Nome: ${nome}`,
